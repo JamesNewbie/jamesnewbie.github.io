@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>詹姆士的作品集</title>
-<meta name="claude:search" content="詹姆士（James Newbie）的個人作品集，一頁式網站。介紹自製的 CISM 證照學習工具和兩個 YouTube 頻道，附作品截圖與連結。主視覺是一張藍色桌球桌，球從外文系飛向資管所。">
-<meta name="description" content="台大外文系畢業，現在念資管所。做學習工具和 YouTube 影片。">
+<meta name="claude:search" content="詹姆士（James Newbie）的個人作品集，一頁式網站。介紹兩個 YouTube 頻道和個人學經歷，附影片縮圖與連結。主視覺是一張藍色桌球桌，球從外文系飛向資管所。">
+<meta name="description" content="台大外文系畢業，現在念資管所。經營兩個 YouTube 頻道。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
@@ -32,17 +32,7 @@ img{display:block;max-width:100%;height:auto}
 .hero svg{display:block;width:100%;height:clamp(250px,38vw,480px)}
 .hero svg text{font:900 46px "Noto Sans TC","Microsoft JhengHei",sans-serif;fill:#fff}
 
-.work{padding-block:clamp(48px,7vw,96px)}
-.work .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center}
-.work+.work{border-top:1px solid var(--line)}
-.work.flip figure{order:-1}
 .txt{display:grid;gap:16px}
-.shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
-dl{display:grid;gap:10px}
-dt{font-weight:700}dd{color:var(--sub)}
-.go{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
-.btn{background:var(--table);color:#fff;text-decoration:none;font-weight:700;padding:9px 20px;border-radius:8px}
-.btn:hover{background:#0b3d84}
 
 .tube{background:var(--table);color:#fff;padding-block:clamp(48px,7vw,96px)}
 .tube a{color:#fff}
@@ -66,7 +56,7 @@ footer{background:#0b1f3d;color:#fff;padding-block:36px}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
 footer b{margin-right:auto;font-size:20px}
 footer a{color:#fff;line-height:44px}
-@media(max-width:760px){.work .in,.about .in,.ch{grid-template-columns:minmax(0,1fr)}.work.flip figure{order:0}}
+@media(max-width:760px){.about .in,.ch{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.about li{grid-template-columns:minmax(0,1fr);gap:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -74,10 +64,10 @@ footer a{color:#fff;line-height:44px}
 <body>
 <header class="hero">
   <div class="in">
-    <nav aria-label="主選單"><b>James Newbie</b><a href="#works">作品</a><a href="#youtube">影片</a><a href="#about">關於我</a></nav>
+    <nav aria-label="主選單"><b>James Newbie</b><a href="#youtube">影片</a><a href="#about">關於我</a></nav>
     <div class="say">
       <h1>我是詹姆士，<br>從外文系打到資管所。</h1>
-      <p>台大外文系畢業，現在念資管所，主要學資訊安全。我會自己寫程式做學習工具，也經營 YouTube 五年。</p>
+      <p>台大外文系畢業，現在念資管所，主要學資訊安全，也經營 YouTube 五年。</p>
     </div>
   </div>
   <svg viewBox="0 0 1400 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="一張桌球桌，左半場寫外文系，右半場寫資管所，橘色的球正飛過網子">
@@ -106,22 +96,7 @@ footer a{color:#fff;line-height:44px}
   </svg>
 </header>
 
-<main id="works">
-  <section class="work flip"><div class="in">
-    <div class="txt">
-      <h2>CISM 學習工作區</h2>
-      <p>我正在準備資安管理證照 CISM，預計 2027 年 3 月考。這是我給自己做的備考工具。</p>
-      <dl>
-        <div><dt>想解決的問題</dt><dd>考試大綱在 2026 年 11 月改版，進度、題目和筆記又散在不同地方。</dd></div>
-        <div><dt>做了什麼</dt><dd>把 13 週進度表、模擬題、單字卡、考試倒數和每天 90 分鐘的計時器放在同一頁，並依新版大綱的四個領域安排。</dd></div>
-        <div><dt>怎麼做的</dt><dd>單一 HTML 檔，進度存在瀏覽器裡，不需要帳號或伺服器。</dd></div>
-      </dl>
-      <div class="go"><a class="btn" href="https://jamesnewbie.github.io/cism-learning-hub/">打開工作區</a><a href="https://github.com/JamesNewbie/cism-learning-hub">原始碼</a></div>
-    </div>
-    <figure class="shot"><img src="img/cism.jpg" width="1008" height="768" alt="CISM 學習工作區首頁，顯示今天的進度、計時器和考試資訊"></figure>
-  </div></section>
-</main>
-
+<main>
 <section class="tube" id="youtube"><div class="in">
   <h2>兩個 YouTube 頻道</h2>
   <div class="ch">
@@ -162,6 +137,7 @@ footer a{color:#fff;line-height:44px}
   </ul>
 </div></section>
 
+</main>
 <footer><div class="in"><b>找我聊聊</b><a href="https://www.instagram.com/james_newbie/">Instagram</a><a href="https://www.youtube.com/@jamesnewbie">YouTube</a><a href="https://github.com/JamesNewbie">GitHub</a></div></footer>
 </body>
 </html>
